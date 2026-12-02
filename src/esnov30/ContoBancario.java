@@ -1,5 +1,5 @@
 package esnov30;
-
+ 
 public class ContoBancario {
 	
 	String intestatario; // variabile tipo string perché è un testo
